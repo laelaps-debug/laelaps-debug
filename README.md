@@ -22,7 +22,20 @@ Ingénieur Docteur. I build energy software - optimisation algorithms, smart cha
 
 ---
 
-## 🇪🇺 Policy Engagement
+## 🇪🇺 Standards and European Networks
+
+### COST Action CA25162 — FutureLands
+**Management Committee Member** · since August 2026 · [Action page](https://www.cost.eu/actions/CA25162/)
+
+Member of WG1 (Urban-Rural Agri-Food Networks), WG3 (Nature and Heritage
+Conservation) and WG5 (Community Science). Connecting French municipalities
+into the network's agroecology work.
+
+### COST Action CA25127 — SmartSolar
+**Member** · since November 2026 · [Action page](https://www.cost.eu/actions/CA25127/)
+
+Smart Practice in Large-scale Solar PV Projects in Europe. Named member of
+WG1–WG4.
 
 ### CEN Workshop Agreement — Climate Risk Assessment for the Built Environment
 **Contributor** · [CWA 18284:2026](https://www.cencenelec.eu/media/CEN-CENELEC/CWAs/RI/2026/cwa18284_2026.pdf)
