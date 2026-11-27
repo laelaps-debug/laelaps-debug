@@ -24,11 +24,6 @@ Ingénieur Docteur. I build energy software - optimisation algorithms, smart cha
 
 ## 🇪🇺 Policy Engagement
 
-### European Commission – Data Centre Energy Efficiency Rating Scheme
-**Submitted expert feedback** | [View Submission](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16035-Energy-efficiency-rating-scheme-for-data-centres-in-Europe/F33393681_en)
-
-Provided expert feedback to the European Commission on the proposed energy efficiency rating scheme for data centres in Europe—contributing to EU policy development on energy efficiency and sustainability.
-
 ### CEN Workshop Agreement — Climate Risk Assessment for the Built Environment
 **Contributor** · [CWA 18284:2026](https://www.cencenelec.eu/media/CEN-CENELEC/CWAs/RI/2026/cwa18284_2026.pdf)
 
@@ -37,6 +32,11 @@ neighbourhood scale, aligned with the IPCC AR5/AR6 risk framework and EN ISO 140
 through the CEN/CENELEC commenting process. Listed in the foreword as an Individual Professional *(published as "Adithya Ramanthan Krishnan")*.
 
 Approved 2026-10-26, published November 2026 · Secretariat: UNI (Italy) · 57 contributors across 14 EU countries
+
+### European Commission – Data Centre Energy Efficiency Rating Scheme
+**Submitted expert feedback** | [View Submission](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16035-Energy-efficiency-rating-scheme-for-data-centres-in-Europe/F33393681_en)
+
+Provided expert feedback to the European Commission on the proposed energy efficiency rating scheme for data centres in Europe—contributing to EU policy development on energy efficiency and sustainability.
 
 ---
 
